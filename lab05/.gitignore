@@ -1,0 +1,8 @@
+/build/
+/sqrt
+/.venv/
+__pycache__/
+*.pyc
+.~lock.*#
+*~
+/common/LICENSE-Intel.txt
